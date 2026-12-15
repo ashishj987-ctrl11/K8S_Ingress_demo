@@ -75,3 +75,8 @@ By itself, an Ingress resource is only a set of routing rules (YAML). To enforce
 * **Centralized SSL/TLS Security:** SSL certificates are managed once at the Ingress layer instead of configuring HTTPS inside every individual microservice container.
 * **Zero-Downtime Microservice Evolution:** Teams can split monoliths, version APIs (`/v1` -> `/v2`), or run canary rollouts without changing public URLs.
 * **Edge Perimeter Protection:** Enforces authentication, rate limiting, IP allowlisting, and WAF policies before traffic ever reaches internal pods.
+
+---
+
+## 5. Step-by-Step Lab Walkthrough
+For complete installation commands, cluster setup, and `curl` verification steps, see **[SETUP_GUIDE.md](./SETUP_GUIDE.md)**.
